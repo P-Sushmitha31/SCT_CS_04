@@ -2,7 +2,7 @@
 
 #  Keylogger - Internship Task 4
 
-A beginner-friendly Python keylogger that records and logs keystrokes to a file.
+A Python keylogger that records and logs keystrokes to a file.
 Built for educational purposes as part of a cybersecurity internship.
 
 # Description
@@ -21,7 +21,7 @@ pip install pynput
 
 # How to Run
 
-python keylogger.py
+py task-04.py
 
 - The program will start listening to your keystrokes.
 - Keystrokes are saved to "keylog.txt" in the same folder.
